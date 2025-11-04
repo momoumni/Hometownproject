@@ -1,0 +1,50 @@
+/**
+Palette: https://scrimba.com/links/hometown-palette
+RED: #E63946
+LIGHT: #F1FAEE
+AQUA: #A8DADC
+LIGHT BLUE: #457B9D
+DARK BLUE: #1D3557
+
+*/
+
+body {
+    text-align: center;
+    margin: 0;
+}
+
+img {
+    width: 100px;
+} 
+
+#hero-section {
+    background-image: url('./images/torshov.jpg');
+    background-size: cover;
+    background-position: center;
+    margin-bottom: 100px;
+    padding: 50px;
+    color: #F1FAEE;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+#hero-section h1 {
+  margin-top: 0;
+  background: #457B9D;
+  display: inline-block;
+  padding: 4px 8px;
+  border-radius: 8px;
+  
+}
+
+#hero-section h2 {
+  margin-top: 0;
+  background: #1D3557;
+  display: inline-block;
+  font-size: medium;
+  padding: 4px 8px;
+  border-radius: 8px;
+  width: 400px;
+}
